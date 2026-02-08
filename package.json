@@ -1,0 +1,63 @@
+{
+  "name": "langchain-x402",
+  "version": "1.0.0",
+  "description": "LangChain tools for x402 Engine — pay-per-call AI, crypto, and storage APIs via HTTP 402 micropayments",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "langchain",
+    "x402",
+    "tools",
+    "ai-agents",
+    "micropayments",
+    "crypto",
+    "image-generation",
+    "code-execution",
+    "ipfs",
+    "pay-per-call",
+    "http-402",
+    "stablecoin",
+    "usdc"
+  ],
+  "author": "agentc22",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentc22/langchain-x402.git"
+  },
+  "homepage": "https://github.com/agentc22/langchain-x402#readme",
+  "bugs": {
+    "url": "https://github.com/agentc22/langchain-x402/issues"
+  },
+  "dependencies": {
+    "@langchain/core": ">=0.3.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "@langchain/core": ">=0.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
